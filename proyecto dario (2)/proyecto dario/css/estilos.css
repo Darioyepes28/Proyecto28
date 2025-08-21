@@ -1,0 +1,95 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #3e78b3;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* ==== FORMULARIO ==== */
+form {
+  background: rgb(167, 87, 87);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  width: 320px;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #c06161;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+form button:hover {
+  background-color: #2980b9;
+}
+
+/* ==== RESULTADO ==== */
+#resultado {
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* ==== TABLA ==== */
+table {
+  width: 90%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  border: 1px solid #dddddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #3498db;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tr:hover {
+  background-color: #eef6fb;
+}
+
+/* ==== ESTILO PARA PROMEDIO ALTO Y BAJO ==== */
+td:nth-child(5) {
+  font-weight: bold;
+}
+
+td.promedio-alto {
+  color: green;
+}
+
+td.promedio-bajo {
+  color: red;
+}
